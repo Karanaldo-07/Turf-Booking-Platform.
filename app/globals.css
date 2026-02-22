@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-white text-dark;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #4caf50 0%, #1c1c1c 65%, #ffd700 100%);
+}
